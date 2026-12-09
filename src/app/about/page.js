@@ -1,7 +1,9 @@
 function Page() {
     return (
         <>
-            <h1>About</h1>
+            <div className="h-screen flex items-center justify-center">
+                <h1 className="text-5xl">About</h1>
+            </div>
         </>
     )
 }

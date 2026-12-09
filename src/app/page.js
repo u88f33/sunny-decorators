@@ -10,7 +10,7 @@ export default function Home() {
          * A video is running in the background covering the whole screen.  
         */
       }
-      <div className="absolute top-0 left-0 w-full min-h-full -z-10 pointer-events-none">
+      <div className="absolute top-0 left-0 w-full h-screen -z-1000 pointer-events-none">
         <video
           className="w-full h-full object-cover"
           src="/media/videos/hero_section_video.mp4"

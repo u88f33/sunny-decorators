@@ -54,7 +54,7 @@ export default function Header() {
    const dialog = open ? { role: "dialog", "aria-modal": "true", "aria-label": "Menu" } : {};
 
    return (
-      <header className="sticky top-0 z-30 px-4 pt-4 md:px-8">
+      <header className="fixed w-full top-0 z-30 px-4 pt-4 md:px-8">
 
 
          <nav id="nav-capsule" aria-label="Main" onKeyDown={onKeyDown} className="mx-auto max-w-7xl">
