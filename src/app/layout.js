@@ -2,6 +2,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/layout/header/Header";
 import Footer from "@/layout/footer/Footer";
+import Container from "@/layout/Container/Container";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,7 +27,9 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col">
         <Header />
-        {children}
+        <Container>
+          { children }
+        </Container>
         <Footer />
       </body>
     </html>
