@@ -87,69 +87,79 @@ export default function Header() {
                     </div>
                      <button ref={closeRef} type="button" id="nav-capsule-close" onClick={() => setOpen(false)} aria-label="Close menu" className="-mr-2 inline-flex size-10 cursor-pointer items-center justify-center rounded-full text-neutral-950 transition-colors duration-150 hover:bg-neutral-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600 dark:text-neutral-50 dark:hover:bg-neutral-800 dark:focus-visible:outline-rose-500"><svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button>
                   </div>
-                  <ul className="flex flex-col gap-1 px-3 pb-3 md:flex-row md:items-center md:p-0">
+                  <ul className="flex flex-col gap-1 px-3 pb-3 md:flex-row md:items-center md:p-0 max-md:mt-18">
 
                      <li>
                         <Link href="/" className="flex items-center font-medium 
-                        transition-colors duration-150 max-md:rounded max-md:px-3 
+                        transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
                         md:hover:text-gray-950 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-neutral-400 
-                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50">
+                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
+                        max-md:border-b max-md:border-b-primary"
+                        onClick={ () => setOpen( prev => !prev ) }>
                         Home
                         </Link>
                     </li>
 
                      <li>
                         <Link href="/about" className="flex items-center font-medium 
-                        transition-colors duration-150 max-md:rounded max-md:px-3 
+                        transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
                         md:hover:text-gray-950 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-neutral-400 
-                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50">
+                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
+                        max-md:border-b max-md:border-b-primary"
+                        onClick={ () => setOpen( prev => !prev ) }>
                         About
                         </Link>
                     </li>
 
                      <li>
                         <Link href="/services" className="flex items-center font-medium 
-                        transition-colors duration-150 max-md:rounded max-md:px-3 
+                        transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
                         md:hover:text-gray-950 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-neutral-400 
-                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50">
+                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
+                        max-md:border-b max-md:border-b-primary"
+                        onClick={ () => setOpen( prev => !prev ) }>
                         Services
                         </Link>
                     </li>
 
                      <li>
                         <Link href="/gallery" className="flex items-center font-medium 
-                        transition-colors duration-150 max-md:rounded max-md:px-3 
+                        transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
                         md:hover:text-gray-950 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-neutral-400 
-                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50">
+                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
+                        max-md:border-b max-md:border-b-primary"
+                        onClick={ () => setOpen( prev => !prev ) }>
                         Gallery
                         </Link>
                     </li>
 
                      <li>
                         <Link href="/contact" className="flex items-center font-medium 
-                        transition-colors duration-150 max-md:rounded max-md:px-3 
+                        transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
                         md:hover:text-gray-950 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-neutral-400 
-                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50">
+                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
+                        max-md:border-b max-md:border-b-primary"
+                        onClick={ () => setOpen( prev => !prev ) }>
                         Contact
                         </Link>
                     </li>
