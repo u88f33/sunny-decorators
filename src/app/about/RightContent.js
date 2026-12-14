@@ -24,6 +24,7 @@ export default function RightContent() {
                <div className="mt-6 text-base/7 text-neutral-600 dark:text-neutral-400">
                   <ul className="list-none space-y-8">
 
+                     {/** Can be made component */}
                      <li>
                         <div className="flex items-center gap-4">
                            <div className="">
