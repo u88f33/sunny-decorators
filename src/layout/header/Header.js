@@ -54,13 +54,13 @@ export default function Header() {
    const dialog = open ? { role: "dialog", "aria-modal": "true", "aria-label": "Menu" } : {};
 
    return (
-      <header className="fixed w-full top-0 z-30 px-4 pt-4 md:px-8">
+      <header className="fixed container inset-x-0 mx-auto top-0 z-30 px-4 pt-4 md:px-8">
 
 
-         <nav id="nav-capsule" aria-label="Main" onKeyDown={onKeyDown} className="mx-auto max-w-7xl">
+         <nav id="nav-capsule" aria-label="Main" onKeyDown={onKeyDown} className="w-full">
 
 
-            <div className="relative flex h-14 items-center justify-between gap-2 pr-2 pl-1 overflow-hidden rounded-full border border-primary bg-gray-950/80 sm:backdrop-blur-lg">
+            <div className="relative flex h-14 items-center justify-between gap-2 pr-2 pl-1 overflow-hidden rounded-full border border-primary bg-gray-950/80 md:backdrop-blur-lg">
                <Link href="/" className="mr-4 flex shrink-0 items-center rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600 dark:focus-visible:outline-rose-500">
                     <Image
                         src="/logo/logo_without_bg.png"
@@ -99,7 +99,15 @@ export default function Header() {
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white 
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
                         max-md:border-b max-md:border-b-primary"
-                        onClick={ () => setOpen( prev => !prev ) }>
+                        onClick={ 
+                           () => setOpen( prev => {
+                              if ( window.innerWidth < 768 ) {
+                                 return !prev
+                              } else {
+                                 return false;
+                              }
+                           })  
+                        }>
                         Home
                         </Link>
                     </li>
@@ -114,7 +122,15 @@ export default function Header() {
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
                         max-md:border-b max-md:border-b-primary"
-                        onClick={ () => setOpen( prev => !prev ) }>
+                        onClick={ 
+                           () => setOpen( prev => {
+                              if ( window.innerWidth < 768 ) {
+                                 return !prev
+                              } else {
+                                 return false;
+                              }
+                           })  
+                        }>
                         About
                         </Link>
                     </li>
@@ -129,23 +145,16 @@ export default function Header() {
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
                         max-md:border-b max-md:border-b-primary"
-                        onClick={ () => setOpen( prev => !prev ) }>
+                        onClick={ 
+                           () => setOpen( prev => {
+                              if ( window.innerWidth < 768 ) {
+                                 return !prev
+                              } else {
+                                 return false;
+                              }
+                           })  
+                        }>
                         Services
-                        </Link>
-                    </li>
-
-                     <li>
-                        <Link href="/gallery" className="flex items-center font-medium 
-                        transition-colors duration-150 max-md:px-3 
-                        max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
-                        max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
-                        md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
-                        md:hover:text-gray-950 dark:max-md:text-neutral-50 
-                        dark:max-md:hover:bg-neutral-800 dark:md:text-white
-                        dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
-                        max-md:border-b max-md:border-b-primary"
-                        onClick={ () => setOpen( prev => !prev ) }>
-                        Gallery
                         </Link>
                     </li>
 
@@ -159,7 +168,15 @@ export default function Header() {
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
                         max-md:border-b max-md:border-b-primary"
-                        onClick={ () => setOpen( prev => !prev ) }>
+                        onClick={ 
+                           () => setOpen( prev => {
+                              if ( window.innerWidth < 768 ) {
+                                 return !prev
+                              } else {
+                                 return false;
+                              }
+                           })  
+                        }>
                         Contact
                         </Link>
                     </li>

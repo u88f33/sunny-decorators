@@ -4,7 +4,6 @@ export default function Hero() {
   return (
     <section className="w-full flex h-screen items-center justify-center overflow-hidden">
 
-
       {/* Foreground website content */}
       <div className="relative z-10 flex md:w-8/12 mx-auto flex-col h-screen items-center justify-center sm:px-6 text-center text-white">
         <p className="mt-4 md:px-20 text-base font-bold leading-10 sm:leading-14 text-gray-200 md:text-4xl max-md:text-2xl">

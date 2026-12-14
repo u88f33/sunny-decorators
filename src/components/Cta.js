@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FaArrowRight } from "react-icons/fa";
 
 export default function Cta() {
    return (
@@ -29,8 +30,8 @@ export default function Cta() {
                      motion-reduce:transition-none dark:bg-neutral-900 dark:text-primary 
                      dark:hover:bg-primary dark:focus-visible:outline-primary
                      dark:hover:text-neutral-900 border border-primary">
-                        Get started free
-                        <svg className="size-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                        Explore Services
+                        <FaArrowRight />
                   </Link>
                </div>
             </div>

@@ -6,7 +6,7 @@ export default function Footer() {
    return (
       <footer aria-labelledby="ft-simple-title" className="border-t border-neutral-200 bg-white pr-4 md:px-8 dark:border-neutral-800 dark:bg-neutral-950">
          <h2 id="ft-simple-title" className="sr-only font-semibold">Footer</h2>
-         <div className="mx-auto max-w-7xl">
+         <div className="container px-8 mx-auto">
             <div className="flex flex-col items-center gap-6 py-10 md:flex-row md:items-center md:justify-between">
                <Link href="#" className="flex shrink-0 items-center gap-2 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600 dark:focus-visible:outline-rose-500">
                   <div className="overflow-hidden w-70 min-h-30">
