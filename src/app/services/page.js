@@ -1,10 +1,20 @@
+import BGvideo from "@/components/BGvideo";
+import ImageContentCard from "./CardSection";
+
 function Page() {
     return (
-        <>
-            <div className="h-screen flex items-center justify-center">
-                <h1 className="text-5xl">Services</h1>
+        <div className="min-h-screen w-full">
+            <div className="w-full h-[40vh]">
+                <BGvideo classes={"w-full h-[40vh]"} />
             </div>
-        </>
+            <section className="min-h-[70vh] flex flex-col py-24 overflow-hidden">
+                <div className="mb-6 flex flex-col items-center">
+                    <h1 className="text-6xl font-bold text-center">Services</h1>
+                    <span className="bg-primary w-50 h-[2] inline-block mt-3"></span>
+                </div>
+                <ImageContentCard />
+            </section>
+        </div>
     )
 }
 

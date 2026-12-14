@@ -5,7 +5,7 @@ export default function RightContent() {
    return (
       <section aria-labelledby="cs-split-title" className="bg-white px-4 py-16 md:px-8 md:py-24 dark:bg-black">
          <div className="mx-auto grid container items-center gap-12 lg:grid-cols-2 lg:gap-16">
-            <figure>
+            <figure className="max-sm:hidden">
                <div className="aspect-4/3 overflow-hidden rounded-4xl bg-neutral-100 dark:bg-neutral-800">
                   <Image
                         src="/media/images/image_1.jpeg" 
@@ -27,9 +27,9 @@ export default function RightContent() {
                      <li>
                         <div className="flex items-center gap-4">
                            <div className="">
-                              <IoIosArrowDroprightCircle className="text-primary text-6xl" />
+                              <IoIosArrowDroprightCircle className="text-primary text-6xl max-sm:hidden" />
                            </div>
-                           <div className="w-9/12">
+                           <div className="w-full sm:w-9/12">
                               <h1 className="text-primary text-2xl font-bold mb-2">Over 25 Years of Experience</h1>
                               <p>
                                  With more than two decades of experience since 2000, we understand how to organize and decorate events with care, excellence, and professionalism.
@@ -41,9 +41,9 @@ export default function RightContent() {
                      <li>
                         <div className="flex items-center gap-4">
                            <div className="">
-                              <IoIosArrowDroprightCircle className="text-primary text-6xl" />
+                              <IoIosArrowDroprightCircle className="text-primary text-6xl max-sm:hidden" />
                            </div>
-                           <div className="w-9/12">
+                           <div className="w-full sm:w-9/12">
                               <h1 className="text-primary text-2xl font-bold mb-2">Complete Event Services</h1>
                               <p>
                                  From wedding and flower decorations to catering, lighting, and stage arrangements, we provide multiple event services under one roof.
@@ -55,9 +55,9 @@ export default function RightContent() {
                      <li>
                         <div className="flex items-center gap-4">
                            <div className="">
-                              <IoIosArrowDroprightCircle className="text-primary text-6xl" />
+                              <IoIosArrowDroprightCircle className="text-primary text-6xl max-sm:hidden" />
                            </div>
-                           <div className="w-9/12">
+                           <div className="wj-full sm:w-9/12">
                               <h1 className="text-primary text-2xl font-bold mb-2">Quality and Customer Satisfaction</h1>
                               <p>
                                  We focus on quality, attention to detail, and customer satisfaction to ensure every event reflects your vision and becomes a memorable experience.
