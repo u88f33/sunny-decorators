@@ -12,7 +12,10 @@ export default function Hero() {
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <a
             href="tel:+923125442264"
-            className="flex border-2 border-primary items-center rounded-full bg-gray-950 px-5 py-3 text-sm font-semibold text-primary transition hover:bg-gray-900"
+            className="flex border-2 border-primary items-center rounded-full 
+            px-5 py-3 text-sm font-semibold text-primary transition bg-white
+            hover:bg-neutral-300 dark:bg-black dark:border-primary 
+            dark:hover:bg-neutral-800"
           >
             <IoCall className="mr-2 size-5 text-primary" />
             <span>CALL NOW</span>

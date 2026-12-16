@@ -1,5 +1,5 @@
 import BGvideo from "@/components/BGvideo";
-import ImageContentCard from "./CardSection";
+import ImageContentCard from "@/components/services/CardSection";
 
 function Page() {
     return (

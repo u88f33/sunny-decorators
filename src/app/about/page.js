@@ -1,6 +1,6 @@
 import BGvideo from "@/components/BGvideo";
-import LeftContent from "./LeftContent";
-import RightContent from "./RightContent";
+import LeftContent from "@/components/about/LeftContent";
+import RightContent from "@/components/about/RightContent";
 
 function Page() {
     return (
