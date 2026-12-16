@@ -9,7 +9,7 @@ function Page() {
             </div>
             <section className="min-h-[70vh] flex flex-col py-24 overflow-hidden bg-white dark:bg-black">
                 <div className="mb-6 flex flex-col items-center">
-                    <h1 className="text-6xl font-bold text-center text-black dark:text-white">Services</h1>
+                    <h1 className="font-heading tracking-wider text-6xl font-bold text-center text-black dark:text-white">Services</h1>
                     <span className="bg-primary w-50 h-[2] inline-block mt-3"></span>
                 </div>
                 <ImageContentCard />

@@ -8,7 +8,7 @@ function RightContentList({
 }) {
   return (
     <li>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center sm:gap-4">
             <div className="">
                 <IoIosArrowDroprightCircle className="text-primary text-6xl max-sm:hidden" />
             </div>

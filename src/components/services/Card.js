@@ -22,10 +22,10 @@ export default function Card({
                     />
                 </div>
                 <div className="flex flex-1 flex-col p-4 @3xs:p-5 @sm:p-6">
-                    <h3 className="text-base font-semibold text-neutral-950 @sm:text-lg dark:text-neutral-50">
+                    <h3 className="font-heading tracking-wider leading-8 mb-2 text-xl font-semibold text-neutral-950 @sm:text-lg dark:text-neutral-50">
                         { cardHeading }
                     </h3>
-                    <p className="mt-1.5 text-sm/6 text-neutral-600 @sm:text-[15px]/6 dark:text-neutral-400">
+                    <p className="font-para mt-1.5 text-sm/6 text-neutral-600 @sm:text-[15px]/6 dark:text-neutral-400">
                         { cardParagraph }
                     </p>
                 </div>

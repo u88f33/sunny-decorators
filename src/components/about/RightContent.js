@@ -18,9 +18,9 @@ export default function RightContent() {
                </div>
             </figure>
 
-            <div className="max-w-[70ch]">
-               <h2 id="cs-split-title" className="text-3xl font-semibold tracking-tight text-balance leading-12 text-neutral-950 sm:text-2xl dark:text-neutral-50">
-                  WHY CHOOSE SUNNY DECORATORS?
+            <div className="max-w-[70ch] max-sm:pl-2">
+               <h2 id="cs-split-title" className="font-heading text-3xl font-semibold tracking-wider text-balance leading-12 text-neutral-950 sm:text-2xl dark:text-neutral-50">
+                  Why Choose Sunny Decorators?
                </h2>
                <div className="mt-6 text-base/7 text-neutral-600 dark:text-neutral-400">
                   <ul className="list-none space-y-8">
