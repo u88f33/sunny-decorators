@@ -7,52 +7,41 @@ export default function ImageContentCard() {
             <h2 id="cards-content-title" className="sr-only font-semibold">Kestrel for every team</h2>
             <ul className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
                <Card 
-                  imageSrc={"/media/images/image_2.jpeg"}
+                  imageSrc={"/media/images/wedding_decoration.webp"}
                   imageAlt={"Catering Services"}
-                  cardHeading={"Catering Services"}
-                  cardParagraph={"Async updates, recorded walkthroughs and a daily digest keep everyone moving without another call."}
+                  cardHeading={"Wedding Decorations"}
+                  cardParagraph={"Make your special day unforgettable with elegant wedding decorations, beautiful themes, and creative arrangements for Mehandi, Barat, and Walima ceremonies."}
                />
                <Card 
-                  imageSrc={"/media/images/image_1.jpeg"}
+                  imageSrc={"/media/images/corporate_events.webp"}
                   imageAlt={"Catering Services"}
-                  cardHeading={"Catering Services"}
-                  cardParagraph={"Async updates, recorded walkthroughs and a daily digest keep everyone moving without another call."}
+                  cardHeading={"Corporate and Educational Events"}
+                  cardParagraph={"We provide professional event decoration services for corporate functions, school events, college functions, and university events in Islamabad and Rawalpindi."}
                />
                <Card 
-                  imageSrc={"/media/images/image_3.jpeg"}
+                  imageSrc={"/media/images/family_gatherings.webp"}
                   imageAlt={"Catering Services"}
-                  cardHeading={"Catering Services"}
-                  cardParagraph={"Async updates, recorded walkthroughs and a daily digest keep everyone moving without another call."}
+                  cardHeading={"Family Gatherings & Small Party Decorations"}
+                  cardParagraph={"Make Family Gatherings and Small Parties more memorable with creative party decorations, attractive themes, and beautifully arranged event spaces."}
                />
                <Card 
-                  imageSrc={"/media/images/image_5.jpeg"}
+                  imageSrc={"/media/images/catering_services.webp"}
                   imageAlt={"Catering Services"}
                   cardHeading={"Catering Services"}
-                  cardParagraph={"Async updates, recorded walkthroughs and a daily digest keep everyone moving without another call."}
+                  cardParagraph={"Make every occasion special with our professional catering services, offering delicious food and quality arrangements for weddings, parties, and corporate events."}
                />
                <Card 
-                  imageSrc={"/media/images/image_3.jpeg"}
+                  imageSrc={"/media/images/stage_decoration.webp"}
                   imageAlt={"Catering Services"}
-                  cardHeading={"Catering Services"}
-                  cardParagraph={"Async updates, recorded walkthroughs and a daily digest keep everyone moving without another call."}
+                  cardHeading={"Stage Decorations"}
+                  cardParagraph={"Create a beautiful focal point for your event with professionally designed stage decorations, customized backdrops, and elegant setups for every occasion."}
+                  colStart={"xl:col-start-2"}
                />
                <Card 
-                  imageSrc={"/media/images/image_2.jpeg"}
+                  imageSrc={"/media/images/flowers_decoration.webp"}
                   imageAlt={"Catering Services"}
-                  cardHeading={"Catering Services"}
-                  cardParagraph={"Async updates, recorded walkthroughs and a daily digest keep everyone moving without another call."}
-               />
-               <Card 
-                  imageSrc={"/media/images/image_1.jpeg"}
-                  imageAlt={"Catering Services"}
-                  cardHeading={"Catering Services"}
-                  cardParagraph={"Async updates, recorded walkthroughs and a daily digest keep everyone moving without another call."}
-               />
-               <Card 
-                  imageSrc={"/media/images/image_3.jpeg"}
-                  imageAlt={"Catering Services"}
-                  cardHeading={"Catering Services"}
-                  cardParagraph={"Async updates, recorded walkthroughs and a daily digest keep everyone moving without another call."}
+                  cardHeading={"Flower Decorations"}
+                  cardParagraph={"Add beauty and elegance to your celebrations with stunning fresh and artificial flower decorations, beautifully arranged to create a memorable atmosphere."}
                />
 
             </ul>

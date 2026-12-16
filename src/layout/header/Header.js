@@ -1,5 +1,6 @@
 "use client";
 
+import ThemeToggle from "@/components/header/ThemeToggle";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -60,7 +61,7 @@ export default function Header() {
          <nav id="nav-capsule" aria-label="Main" onKeyDown={onKeyDown} className="w-full">
 
 
-            <div className="relative flex h-14 items-center justify-between gap-2 pr-2 pl-1 overflow-hidden rounded-full border border-primary bg-gray-950/80 md:backdrop-blur-lg">
+            <div className="relative flex h-14 items-center justify-between gap-2 pr-2 pl-1 overflow-hidden rounded-full border border-primary bg-gray-200 md:backdrop-blur-lg dark:bg-gray-950/80 ">
                <Link href="/" className="mr-4 flex shrink-0 items-center rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600 dark:focus-visible:outline-rose-500">
                     <Image
                         src="/logo/logo_without_bg.png"
@@ -95,7 +96,7 @@ export default function Header() {
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-900 md:hover:bg-secondary 
-                        md:hover:text-gray-950 dark:max-md:text-neutral-50 
+                        md:hover:text-gray-100 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white 
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
                         max-md:border-b max-md:border-b-primary"
@@ -118,7 +119,7 @@ export default function Header() {
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
-                        md:hover:text-gray-950 dark:max-md:text-neutral-50 
+                        md:hover:text-gray-100 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
                         max-md:border-b max-md:border-b-primary"
@@ -141,7 +142,7 @@ export default function Header() {
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
-                        md:hover:text-gray-950 dark:max-md:text-neutral-50 
+                       md:hover:text-gray-100 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
                         max-md:border-b max-md:border-b-primary"
@@ -164,7 +165,7 @@ export default function Header() {
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
                         md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
-                        md:hover:text-gray-950 dark:max-md:text-neutral-50 
+                        md:hover:text-gray-100 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
                         max-md:border-b max-md:border-b-primary"
@@ -183,8 +184,12 @@ export default function Header() {
                   </ul>
                </div>
 
+                     
+               <div>
+                  <ThemeToggle />
+                  <button ref={toggleRef} type="button" id="nav-capsule-toggle" onClick={() => setOpen(true)} aria-label="Menu" aria-expanded={open ? "true" : "false"} aria-controls="nav-capsule-menu" className="inline-flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-neutral-950 transition-colors duration-150 hover:bg-neutral-950/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6d531c] md:hidden dark:text-neutral-50 dark:hover:bg-neutral-800 dark:focus-visible:outline-[#6d531c]"><svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
+               </div>
 
-               <button ref={toggleRef} type="button" id="nav-capsule-toggle" onClick={() => setOpen(true)} aria-label="Menu" aria-expanded={open ? "true" : "false"} aria-controls="nav-capsule-menu" className="inline-flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-neutral-950 transition-colors duration-150 hover:bg-neutral-950/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6d531c] md:hidden dark:text-neutral-50 dark:hover:bg-neutral-800 dark:focus-visible:outline-[#6d531c]"><svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg></button>
             </div>
 
 

@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "@/layout/header/Header";
 import Footer from "@/layout/footer/Footer";
 import Container from "@/layout/Container/Container";
+import { ThemeProvider } from "@/context/ThemeContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,11 +27,13 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
     >
       <body className="min-h-full">
+      <ThemeProvider>
         <Header />
         <Container>
           { children }
         </Container>
         <Footer />
+      </ThemeProvider>
       </body>
     </html>
   );
