@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { IoIosArrowDroprightCircle } from "react-icons/io";
+import RightContentList from "./RightContentList";
 
 export default function RightContent() {
    return (
@@ -25,47 +26,20 @@ export default function RightContent() {
                   <ul className="list-none space-y-8">
 
                      {/** Can be made component */}
-                     <li>
-                        <div className="flex items-center gap-4">
-                           <div className="">
-                              <IoIosArrowDroprightCircle className="text-primary text-6xl max-sm:hidden" />
-                           </div>
-                           <div className="w-full sm:w-9/12">
-                              <h1 className="text-primary text-2xl font-bold mb-2">Over 25 Years of Experience</h1>
-                              <p>
-                                 With more than two decades of experience since 2000, we understand how to organize and decorate events with care, excellence, and professionalism.
-                              </p>
-                           </div>
-                        </div>
-                     </li>
+                     <RightContentList 
+                        listHeading="Over 25 Years of Experience"
+                        listParagraph="With more than two decades of experience since 2000, we understand how to organize and decorate events with care, excellence, and professionalism."
+                     />
 
-                     <li>
-                        <div className="flex items-center gap-4">
-                           <div className="">
-                              <IoIosArrowDroprightCircle className="text-primary text-6xl max-sm:hidden" />
-                           </div>
-                           <div className="w-full sm:w-9/12">
-                              <h1 className="text-primary text-2xl font-bold mb-2">Complete Event Services</h1>
-                              <p>
-                                 From wedding and flower decorations to catering, lighting, and stage arrangements, we provide multiple event services under one roof.
-                              </p>
-                           </div>
-                        </div>
-                     </li>
+                     <RightContentList 
+                        listHeading="Complete Event Services"
+                        listParagraph="From wedding and flower decorations to catering, lighting, and stage arrangements, we provide multiple event services under one roof."
+                     />
 
-                     <li>
-                        <div className="flex items-center gap-4">
-                           <div className="">
-                              <IoIosArrowDroprightCircle className="text-primary text-6xl max-sm:hidden" />
-                           </div>
-                           <div className="wj-full sm:w-9/12">
-                              <h1 className="text-primary text-2xl font-bold mb-2">Quality and Customer Satisfaction</h1>
-                              <p>
-                                 We focus on quality, attention to detail, and customer satisfaction to ensure every event reflects your vision and becomes a memorable experience.
-                              </p>
-                           </div>
-                        </div>
-                     </li>
+                     <RightContentList 
+                        listHeading="Quality and Customer Satisfaction"
+                        listParagraph="We focus on quality, attention to detail, and customer satisfaction to ensure every event reflects your vision and becomes a memorable experience."
+                     />
 
                   </ul>
                </div>
