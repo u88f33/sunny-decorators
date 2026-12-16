@@ -10,10 +10,11 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-lora);
+  --font-para: var(--font-jakarta);
   --color-primary: #b89240;
   --color-secondary: #6e5726;
+  --shadow-gold-inner: inset 0 2px 10px 0 rgba(184, 146, 64, 0.8);
 }
 
 @media (prefers-color-scheme: dark) {

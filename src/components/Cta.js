@@ -11,13 +11,20 @@ export default function Cta() {
                <p className="font-mono text-xs tracking-widest text-neutral-600 uppercase dark:text-neutral-400">
                   20 Years of Excellence in Event Decoration
                </p>
-               <h2 id="cta-photo-title" className="mt-4 text-2xl font-semibold tracking-tight text-balance text-neutral-950 sm:text-2xl dark:text-primary">
+               <h2 id="cta-photo-title" className="font-heading mt-4 text-xl tracking-wide font-semibold text-balance text-neutral-950 sm:text-2xl dark:text-primary">
                   Making Your Special Moments Truly Unforgettable
                </h2>
-               <p className="mt-4 max-w-xl text-lg/7 text-pretty text-neutral-600 dark:text-neutral-400">
-               From beautiful wedding decorations to elegant family gatherings 
-               and professional school and university events, Sunny Decorators 
-               brings creativity, quality, and perfection to every occasion.
+               <p className="font-para mt-4 max-w-xl text-lg/7 text-pretty text-neutral-600 dark:text-neutral-400">
+                  Sunny Decorators has extensive experience providing decoration 
+                  and event management services for a wide range of occasions, 
+                  from small family gatherings to large-scale corporate events. 
+                  Over the years, we have had the opportunity to work with 
+                  respected institutions and organizations, including NUML 
+                  University, International Islamic University, and the Pakistan 
+                  Army. Our experience across different types of events reflects 
+                  our commitment to quality, professionalism, and attention to 
+                  detail. We aim to provide reliable services and create 
+                  well-organized event setups that meet our client's requirements.
                </p>
                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                   <Link
@@ -37,7 +44,7 @@ export default function Cta() {
             </div>
             <div className="aspect-3/2 overflow-hidden bg-neutral-200 sm:aspect-2/1 lg:aspect-auto lg:min-h-112 dark:bg-neutral-800">
                <Image 
-                  src="/media/images/home_section.jpg" 
+                  src="/media/images/corporate_events_2.jpeg" 
                   alt="Four colleagues laughing together around a table with a laptop, notes and small plants" className="size-full object-cover"
                   width={600}
                   height={600}

@@ -9,10 +9,10 @@ export default function LeftContent() {
          <div className="mx-auto grid container items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div className="max-w-[60ch]">
                <p className="font-mono text-xs tracking-widest text-neutral-600 uppercase dark:text-primary">About Sunny Decorators</p>
-               <h2 id="cs-split-title" className="mt-3 text-3xl font-semibold tracking-tight text-balance text-neutral-950 sm:text-4xl dark:text-neutral-50">
+               <h2 id="cs-split-title" className="font-heading mt-3 text-3xl font-semibold tracking-tight leading-14 text-balance text-neutral-950 sm:text-4xl dark:text-neutral-50">
                   Crafting Beautiful Memories Since 2000
                </h2>
-               <div className="mt-6 text-base/7 text-neutral-600 dark:text-neutral-400">
+               <div className="font-para mt-6 text-base/7 text-neutral-600 dark:text-neutral-400">
                   <p>
                      Sunny Decorators is a trusted event decoration and catering 
                      service provider in Islamabad and Rawalpindi, delivering 
@@ -39,7 +39,7 @@ export default function LeftContent() {
                <Link 
                   href="/services" 
                   className="group/link mt-8 inline-flex items-center gap-2
-                  text-sm font-medium border border-primary rounded-lg py-2 px-4 whitespace-nowrap
+                  text-sm font-medium border border-primary rounded-full py-2 px-4 whitespace-nowrap
                   text-primary focus-visible:outline-2 focus-visible:outline-offset-2
                   focus-visible:outline-primary dark:text-primary dark:focus-visible:outline-primary"
                >
