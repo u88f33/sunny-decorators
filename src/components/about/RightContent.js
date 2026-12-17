@@ -9,8 +9,8 @@ export default function RightContent() {
             <figure className="max-sm:hidden">
                <div className="aspect-4/3 overflow-hidden rounded-4xl bg-neutral-100 dark:bg-neutral-800">
                   <Image
-                        src="/media/images/image_1.jpeg" 
-                        alt="People working on laptops along a long wooden table in a bright, plant-filled workspace" 
+                        src="/media/images/about_section_image_1.jpeg" 
+                        alt="A Wedding arrangement in Islamabad by Sunny Decorators" 
                         className="size-full object-cover"
                         width={600}
                         height={600}

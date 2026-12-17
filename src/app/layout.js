@@ -7,7 +7,7 @@ import { lora, jakarta } from "@/fonts";
 
 export const metadata = {
   title: "Sunny Decorators - Decoration and Catering",
-  description: "Sunny Decorators provides professional event decoration and catering services in Pakistan. We specialize in wedding decorations, floral arrangements, stage decoration, lighting, tents, and corporate events. With over 20 years of experience, we help make every event memorable with quality services and beautiful arrangements.",
+  description: "Sunny Decorators provides professional event decoration and catering services in Pakistan. We specialize in wedding decorations, floral arrangements, stage decoration, lighting, tents, and corporate events. With over 20 years of experience, we help make every event memorable with quality services and beautiful arrangements."
 };
 
 export default function RootLayout({ children }) {
