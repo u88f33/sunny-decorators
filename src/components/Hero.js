@@ -1,5 +1,6 @@
 import { lora } from "@/fonts";
 import { IoCall } from "react-icons/io5";
+import { Typewriter } from "./global";
 
 export default function Hero() {
   return (
@@ -11,8 +12,8 @@ export default function Hero() {
 
         <div className="w-full px-6 py-10 mx-auto bg-neutral-200 rounded-4xl shadow-gold-inner text-left sm:text-center md:w-9/12 lg:w-6/12 dark:bg-neutral-950">
 
-          <h1 className={`font-heading font-black tracking-wide leading-10 text-2xl md:text-3xl md:leading-12 dark:text-primary`}>
-            Decoration and Catering for <span className="tracking-wide">Weddings</span>
+          <h1 className={`font-heading font-black tracking-wide text-2xl md:text-3xl md:leading-12 dark:text-primary`}>
+            Decoration and Catering for <Typewriter />
           </h1>
 
             <p className="font-para mt-4 text-base text-black md:px-8 dark:text-white">

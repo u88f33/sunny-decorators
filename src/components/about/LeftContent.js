@@ -9,7 +9,7 @@ export default function LeftContent() {
          <div className="mx-auto grid container items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div className="max-w-[60ch] max-sm:pl-2">
                <p className="font-mono text-xs tracking-widest text-neutral-600 uppercase dark:text-primary">About Sunny Decorators</p>
-               <h2 id="cs-split-title" className="font-heading tracking-wider mt-3 text-3xl font-semibold leading-14 text-balance text-neutral-950 sm:text-4xl dark:text-neutral-50">
+               <h2 id="cs-split-title" className="font-heading tracking-wider mt-3 text-3xl font-semibold leading-10 text-balance text-neutral-950 sm:text-4xl dark:text-neutral-50">
                   Crafting Beautiful Memories Since 2000
                </h2>
                <div className="font-para mt-6 text-base/7 text-neutral-600 dark:text-neutral-400">

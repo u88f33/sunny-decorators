@@ -3,6 +3,7 @@
 import ThemeToggle from "@/components/header/ThemeToggle";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 export default function Header() {
@@ -11,6 +12,9 @@ export default function Header() {
    const toggleRef = useRef(null);
    const closeRef = useRef(null);
    const opened = useRef(false);
+
+   // usePathname() for getting url path and to show active link
+   let pathname = usePathname();
 
    // One list for every width: pills in the capsule from md, a floating drawer below it.
    // Open, the drawer is a modal dialog: focus goes in, the page behind doesn't scroll, and closing returns focus.
@@ -88,10 +92,10 @@ export default function Header() {
                     </div>
                      <button ref={closeRef} type="button" id="nav-capsule-close" onClick={() => setOpen(false)} aria-label="Close menu" className="-mr-2 inline-flex size-10 cursor-pointer items-center justify-center rounded-full text-neutral-950 transition-colors duration-150 hover:bg-neutral-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600 dark:text-neutral-50 dark:hover:bg-neutral-800 dark:focus-visible:outline-rose-500"><svg className="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button>
                   </div>
-                  <ul className="flex flex-col gap-1 pb-3 md:flex-row md:items-center md:p-0 max-md:mt-18">
+                  <ul className="flex flex-col sm:gap-1 pb-3 md:flex-row md:items-center md:p-0 max-md:mt-18">
 
                      <li>
-                        <Link href="/" className="flex items-center font-medium 
+                        <Link href="/" className={`flex items-center font-medium 
                         transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
@@ -99,7 +103,7 @@ export default function Header() {
                         md:hover:text-gray-100 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white 
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
-                        max-md:border-b max-md:border-b-primary"
+                        max-md:border-b max-md:border-b-primary ${ pathname === "/" ? "bg-primary text-white" : "bg-transparent" }`}
                         onClick={ 
                            () => setOpen( prev => {
                               if ( window.innerWidth < 768 ) {
@@ -114,15 +118,15 @@ export default function Header() {
                     </li>
 
                      <li>
-                        <Link href="/about" className="flex items-center font-medium 
+                        <Link href="/about" className={`flex items-center font-medium 
                         transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
-                        md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
+                        md:whitespace-nowrap md:text-neutral-950 md:hover:bg-secondary 
                         md:hover:text-gray-100 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
-                        max-md:border-b max-md:border-b-primary"
+                        max-md:border-b max-md:border-b-primary ${ pathname === "/about" ? "bg-primary text-white" : "bg-transparent" }`}
                         onClick={ 
                            () => setOpen( prev => {
                               if ( window.innerWidth < 768 ) {
@@ -137,15 +141,15 @@ export default function Header() {
                     </li>
 
                      <li>
-                        <Link href="/services" className="flex items-center font-medium 
+                        <Link href="/services" className={`flex items-center font-medium 
                         transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
-                        md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
+                        md:whitespace-nowrap md:text-neutral-950 md:hover:bg-secondary 
                        md:hover:text-gray-100 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
-                        max-md:border-b max-md:border-b-primary"
+                        max-md:border-b max-md:border-b-primary ${ pathname === "/services" ? "bg-primary text-white" : "bg-transparent" }`}
                         onClick={ 
                            () => setOpen( prev => {
                               if ( window.innerWidth < 768 ) {
@@ -160,15 +164,15 @@ export default function Header() {
                     </li>
 
                      <li>
-                        <Link href="/contact" className="flex items-center font-medium 
+                        <Link href="/contact" className={`flex items-center font-medium 
                         transition-colors duration-150 max-md:px-3 
                         max-md:py-2.5 max-md:text-base max-md:text-neutral-950 
                         max-md:focus:bg-primary md:h-8 md:rounded-full md:px-3 md:text-sm 
-                        md:whitespace-nowrap md:text-neutral-600 md:hover:bg-secondary 
+                        md:whitespace-nowrap md:text-neutral-950 md:hover:bg-secondary 
                         md:hover:text-gray-100 dark:max-md:text-neutral-50 
                         dark:max-md:hover:bg-neutral-800 dark:md:text-white
                         dark:md:hover:bg-secondary dark:md:hover:text-neutral-50
-                        max-md:border-b max-md:border-b-primary"
+                        max-md:border-b max-md:border-b-primary ${ pathname === "/contact" ? "bg-primary text-white" : "bg-transparent" }`}
                         onClick={ 
                            () => setOpen( prev => {
                               if ( window.innerWidth < 768 ) {

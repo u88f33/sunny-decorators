@@ -19,7 +19,7 @@ export default function RightContent() {
             </figure>
 
             <div className="max-w-[70ch] max-sm:pl-2">
-               <h2 id="cs-split-title" className="font-heading text-3xl font-semibold tracking-wider text-balance leading-12 text-neutral-950 sm:text-2xl dark:text-neutral-50">
+               <h2 id="cs-split-title" className="font-heading text-3xl font-semibold tracking-wider text-balance sm:leading-10 text-neutral-950 sm:text-2xl dark:text-neutral-50">
                   Why Choose Sunny Decorators?
                </h2>
                <div className="mt-6 text-base/7 text-neutral-600 dark:text-neutral-400">
