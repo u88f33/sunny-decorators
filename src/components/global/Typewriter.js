@@ -9,7 +9,7 @@ export default function Typewriter() {
         "Weddings",
         "Small Family Gatherings",
         "Corporate Events",
-        "School & University Events"
+        "College & University Events"
     ];
 
     const [wordIndex, setWordIndex] = useState(0);
