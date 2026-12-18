@@ -39,12 +39,10 @@ export default function Hero() {
           </h1>
 
             <p className="font-para mt-4 text-base text-black md:px-8 dark:text-white">
-              Sunny Decorators provides professional event decoration and catering 
-              services for weddings, family gatherings, corporate events, and 
-              special occasions. With over 20 years of experience, we specialize in 
-              stage decoration, floral arrangements, lighting, catering, and complete
-              event setup. We focus on quality services, careful planning, and 
-              attention to detail to meet our client needs.
+              Sunny Decorators provides decoration and catering services for 
+              weddings, family gatherings, and corporate events. With over 20 years
+              of experience, we deliver quality event setups, floral 
+              decorations, stage designs, and lighting services.
             </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
