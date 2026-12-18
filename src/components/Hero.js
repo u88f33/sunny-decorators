@@ -32,13 +32,13 @@ export default function Hero() {
 
       <div className="w-full h-400 flex items-center justify-center px-4">
 
-        <div id="hero-content" className="opacity-0 w-full px-6 py-10 mx-auto bg-neutral-200 rounded-4xl shadow-gold-inner text-left sm:text-center md:w-9/12 lg:w-6/12 dark:bg-neutral-950">
+        <div id="hero-content" className="opacity-0 w-full px-6 py-10 mx-auto bg-neutral-950/10 rounded-4xl shadow-gold-inner text-left sm:text-center md:w-9/12 lg:w-6/12 backdrop-blur-md">
 
-          <h1 className={`font-heading font-black tracking-wide text-2xl md:text-3xl md:leading-12 dark:text-primary`}>
+          <h1 className={`font-heading font-black tracking-wide text-2xl md:text-3xl md:leading-12 text-white`}>
             Decoration and Catering for <Typewriter />
           </h1>
 
-            <p className="font-para mt-4 text-base text-black md:px-8 dark:text-white">
+            <p className="font-para mt-4 text-base text-white">
               Sunny Decorators provides decoration and catering services for 
               weddings, family gatherings, and corporate events. With over 20 years
               of experience, we deliver quality event setups, floral 
